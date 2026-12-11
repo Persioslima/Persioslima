@@ -39,8 +39,7 @@ Dedico meus estudos ao desenvolvimento de aplicações backend, construção de 
 
 ## Projetos em destaque
 
-### Odonto Inteligente
-
+### [Odonto Inteligente](https://github.com/Persioslima/odonto-inteligente)
 Projeto autoral de uma API REST para gestão de uma clínica odontológica fictícia, desenvolvido de forma incremental para consolidar conhecimentos em desenvolvimento backend.
 
 **Tecnologias:** Java, Spring Boot, MongoDB, Docker e OpenCSV.
